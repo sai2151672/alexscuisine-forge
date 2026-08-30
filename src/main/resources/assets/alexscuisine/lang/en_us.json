@@ -1,0 +1,38 @@
+{
+  "itemGroup.alexscuisine": "Alex's Cuisine",
+
+  "item.alexscuisine.cooked_bison": "Cooked Bison",
+  "item.alexscuisine.raw_bison": "Raw Bison",
+  "item.alexscuisine.cooked_bunfungus": "Cooked Bunfungus",
+  "item.alexscuisine.raw_bunfungus": "Raw Bunfungus",
+  "item.alexscuisine.cooked_centipede_leg": "Cooked Centipede Leg",
+
+  "item.alexscuisine.kangaroo_shank": "Kangaroo Shank",
+  "item.alexscuisine.cooked_kangaroo_shank": "Cooked Kangaroo Shank",
+  "item.alexscuisine.loose_moose_rib": "Loose Moose Rib",
+  "item.alexscuisine.cooked_loose_moose_rib": "Cooked Loose Moose Rib",
+  "item.alexscuisine.bison_mince": "Bison Mince",
+  "item.alexscuisine.bison_patty": "Bison Patty",
+  "item.alexscuisine.raw_bunfungus_drumstick": "Raw Bunfungus Drumstick",
+  "item.alexscuisine.cooked_bunfungus_drumstick": "Cooked Bunfungus Drumstick",
+  "item.alexscuisine.raw_catfish_slice": "Raw Catfish Slice",
+  "item.alexscuisine.cooked_catfish_slice": "Cooked Catfish Slice",
+  "item.alexscuisine.raw_bear_shank": "Raw Bear Shank",
+  "item.alexscuisine.cooked_bear_shank": "Cooked Bear Shank",
+  "item.alexscuisine.raw_crocodile_tail": "Raw Crocodile Tail",
+  "item.alexscuisine.cooked_crocodile_tail": "Cooked Crocodile Tail",
+  "item.alexscuisine.raw_caiman_ribs": "Raw Caiman Ribs",
+  "item.alexscuisine.cooked_caiman_ribs": "Cooked Caiman Ribs",
+
+  "item.alexscuisine.gongylidia_bruschetta": "Gongylidia Bruschetta",
+  "item.alexscuisine.maggot_salad": "Maggot Salad",
+  "item.alexscuisine.kangaroo_stew": "Kangaroo Stew",
+  "item.alexscuisine.acacia_blossom_soup": "Acacia Blossom Soup",
+  "item.alexscuisine.lobster_pasta": "Lobster Pasta",
+  "item.alexscuisine.bison_burger": "Bison Burger",
+  "item.alexscuisine.bunfungus_sandwich": "Bunfungus Sandwich",
+  "item.alexscuisine.kangaroo_pasta": "Kangaroo Pasta",
+  "item.alexscuisine.bear_stew": "Bear Stew",
+  "item.alexscuisine.swamp_gumbo": "Swamp Gumbo",
+  "item.alexscuisine.caiman_ribs_platter": "Caiman Ribs Platter"
+}

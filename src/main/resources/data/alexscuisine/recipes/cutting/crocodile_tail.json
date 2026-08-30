@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "alexscuisine:raw_crocodile_tail"
+    }
+  ],
+  "tool": {
+    "tag": "forge:tools/knives"
+  },
+  "result": [
+    {
+      "item": "alexscuisine:cooked_crocodile_tail",
+      "count": 2
+    }
+  ]
+}
