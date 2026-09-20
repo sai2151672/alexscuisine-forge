@@ -3,7 +3,6 @@ package com.alexscuisine.item;
 import com.alexscuisine.AlexsCuisine;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.Items;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
@@ -122,9 +121,5 @@ public class ModItems {
                 event.accept(CAIMAN_RIBS_PLATTER);
             }
         }
-    }
-
-    public static void registerModItems() {
-        // Registration handled by DeferredRegister in mod event bus
     }
 }

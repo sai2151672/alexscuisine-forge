@@ -1,6 +1,5 @@
 package com.alexscuisine.item;
 
-import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
@@ -11,12 +10,9 @@ public class ModFoods {
     private static final int LONG_DURATION = 6000;
 
     private static FoodProperties nourishmentMeal(int hunger, float saturation) {
-        FoodProperties.Builder builder = new FoodProperties.Builder().nutrition(hunger).saturationMod(saturation);
-        MobEffect effect = MobEffects.SATURATION;
-        if (effect != null) {
-            builder.effect(() -> new MobEffectInstance(effect, LONG_DURATION, 0), 1.0F);
-        }
-        return builder.build();
+        return new FoodProperties.Builder().nutrition(hunger).saturationMod(saturation)
+                .effect(() -> new MobEffectInstance(MobEffects.SATURATION, LONG_DURATION, 0), 1.0F)
+                .build();
     }
 
     public static final FoodProperties RAW_BISON = new FoodProperties.Builder().nutrition(4).saturationMod(0.5F).meat().build();
