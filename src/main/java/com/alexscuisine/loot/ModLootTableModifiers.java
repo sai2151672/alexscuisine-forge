@@ -42,94 +42,58 @@ public class ModLootTableModifiers {
         }
     }
 
+    private static LootPool.Builder singleRollPool(Item item, UniformGenerator count, UniformGenerator looting) {
+        return LootPool.lootPool()
+                .setRolls(ConstantValue.exactly(1))
+                .add(LootItem.lootTableItem(item)
+                        .apply(SetItemCountFunction.setCount(count))
+                        .apply(LootingEnchantFunction.lootingMultiplier(looting)));
+    }
+
     private static LootTable bisonLootTable() {
         Item bisonFur = ForgeRegistries.ITEMS.getValue(new ResourceLocation("alexsmobs", "bison_fur"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.RAW_BISON.get())
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 5.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 2.0F)))))
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(bisonFur)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
+                .withPool(singleRollPool(ModItems.RAW_BISON.get(), UniformGenerator.between(2.0F, 5.0F), UniformGenerator.between(0.0F, 2.0F)))
+                .withPool(singleRollPool(bisonFur, UniformGenerator.between(0.0F, 2.0F), UniformGenerator.between(0.0F, 1.0F)))
                 .build();
     }
 
     private static LootTable bunfungusLootTable() {
         Item redMushroom = ForgeRegistries.ITEMS.getValue(new ResourceLocation("minecraft", "red_mushroom"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.RAW_BUNFUNGUS.get())
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 2.0F)))))
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(redMushroom)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 2.0F)))))
+                .withPool(singleRollPool(ModItems.RAW_BUNFUNGUS.get(), UniformGenerator.between(0.0F, 2.0F), UniformGenerator.between(0.0F, 2.0F)))
+                .withPool(singleRollPool(redMushroom, UniformGenerator.between(0.0F, 2.0F), UniformGenerator.between(0.0F, 2.0F)))
                 .build();
     }
 
     private static LootTable grizzlyBearLootTable() {
         Item hairOfBear = ForgeRegistries.ITEMS.getValue(new ResourceLocation("alexsmobs", "hair_of_bear"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.RAW_BEAR_SHANK.get())
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(2.0F, 5.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 2.0F)))))
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(hairOfBear)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
+                .withPool(singleRollPool(ModItems.RAW_BEAR_SHANK.get(), UniformGenerator.between(2.0F, 5.0F), UniformGenerator.between(0.0F, 2.0F)))
+                .withPool(singleRollPool(hairOfBear, UniformGenerator.between(0.0F, 2.0F), UniformGenerator.between(0.0F, 1.0F)))
                 .build();
     }
 
     private static LootTable crocodileLootTable() {
         Item crocScute = ForgeRegistries.ITEMS.getValue(new ResourceLocation("alexsmobs", "crocodile_scute"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.RAW_CROCODILE_TAIL.get())
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(crocScute)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 2.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
+                .withPool(singleRollPool(ModItems.RAW_CROCODILE_TAIL.get(), UniformGenerator.between(1.0F, 3.0F), UniformGenerator.between(0.0F, 1.0F)))
+                .withPool(singleRollPool(crocScute, UniformGenerator.between(0.0F, 2.0F), UniformGenerator.between(0.0F, 1.0F)))
                 .build();
     }
 
     private static LootTable caimanLootTable() {
         Item crocScute = ForgeRegistries.ITEMS.getValue(new ResourceLocation("alexsmobs", "crocodile_scute"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(ModItems.RAW_CAIMAN_RIBS.get())
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 3.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(crocScute)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 1.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
+                .withPool(singleRollPool(ModItems.RAW_CAIMAN_RIBS.get(), UniformGenerator.between(1.0F, 3.0F), UniformGenerator.between(0.0F, 1.0F)))
+                .withPool(singleRollPool(crocScute, UniformGenerator.between(0.0F, 1.0F), UniformGenerator.between(0.0F, 1.0F)))
                 .build();
     }
 
     private static LootTable raccoonLootTable() {
         Item raccoonTail = ForgeRegistries.ITEMS.getValue(new ResourceLocation("alexsmobs", "raccoon_tail"));
         return LootTable.lootTable()
-                .withPool(LootPool.lootPool()
-                        .setRolls(ConstantValue.exactly(1))
-                        .add(LootItem.lootTableItem(raccoonTail)
-                                .apply(SetItemCountFunction.setCount(UniformGenerator.between(0.0F, 1.0F)))
-                                .apply(LootingEnchantFunction.lootingMultiplier(UniformGenerator.between(0.0F, 1.0F)))))
+                .withPool(singleRollPool(raccoonTail, UniformGenerator.between(0.0F, 1.0F), UniformGenerator.between(0.0F, 1.0F)))
                 .build();
     }
 }

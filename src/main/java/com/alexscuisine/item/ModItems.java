@@ -1,6 +1,7 @@
 package com.alexscuisine.item;
 
 import com.alexscuisine.AlexsCuisine;
+import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -14,72 +15,80 @@ public class ModItems {
 
     public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, AlexsCuisine.MOD_ID);
 
+    private static Item food(FoodProperties properties) {
+        return new Item(new Item.Properties().food(properties));
+    }
+
+    private static Item bowlMeal(FoodProperties properties) {
+        return new Item(new Item.Properties().stacksTo(16).food(properties));
+    }
+
     public static final RegistryObject<Item> KANGAROO_SHANK = ITEMS.register("kangaroo_shank",
-            () -> new Item(new Item.Properties().food(ModFoods.KANGAROO_SHANK)));
+            () -> food(ModFoods.KANGAROO_SHANK));
     public static final RegistryObject<Item> COOKED_KANGAROO_SHANK = ITEMS.register("cooked_kangaroo_shank",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_KANGAROO_SHANK)));
+            () -> food(ModFoods.COOKED_KANGAROO_SHANK));
     public static final RegistryObject<Item> LOOSE_MOOSE_RIB = ITEMS.register("loose_moose_rib",
-            () -> new Item(new Item.Properties().food(ModFoods.LOOSE_MOOSE_RIB)));
+            () -> food(ModFoods.LOOSE_MOOSE_RIB));
     public static final RegistryObject<Item> COOKED_LOOSE_MOOSE_RIB = ITEMS.register("cooked_loose_moose_rib",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_LOOSE_MOOSE_RIB)));
+            () -> food(ModFoods.COOKED_LOOSE_MOOSE_RIB));
     public static final RegistryObject<Item> BISON_MINCE = ITEMS.register("bison_mince",
-            () -> new Item(new Item.Properties().food(ModFoods.BISON_MINCE)));
+            () -> food(ModFoods.BISON_MINCE));
     public static final RegistryObject<Item> BISON_PATTY = ITEMS.register("bison_patty",
-            () -> new Item(new Item.Properties().food(ModFoods.BISON_PATTY)));
+            () -> food(ModFoods.BISON_PATTY));
     public static final RegistryObject<Item> RAW_BUNFUNGUS_DRUMSTICK = ITEMS.register("raw_bunfungus_drumstick",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_BUNFUNGUS_DRUMSTICK)));
+            () -> food(ModFoods.RAW_BUNFUNGUS_DRUMSTICK));
     public static final RegistryObject<Item> COOKED_BUNFUNGUS_DRUMSTICK = ITEMS.register("cooked_bunfungus_drumstick",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_BUNFUNGUS_DRUMSTICK)));
+            () -> food(ModFoods.COOKED_BUNFUNGUS_DRUMSTICK));
     public static final RegistryObject<Item> RAW_CATFISH_SLICE = ITEMS.register("raw_catfish_slice",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_CATFISH_SLICE)));
+            () -> food(ModFoods.RAW_CATFISH_SLICE));
     public static final RegistryObject<Item> COOKED_CATFISH_SLICE = ITEMS.register("cooked_catfish_slice",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_CATFISH_SLICE)));
+            () -> food(ModFoods.COOKED_CATFISH_SLICE));
     public static final RegistryObject<Item> RAW_BEAR_SHANK = ITEMS.register("raw_bear_shank",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_BEAR_SHANK)));
+            () -> food(ModFoods.RAW_BEAR_SHANK));
     public static final RegistryObject<Item> COOKED_BEAR_SHANK = ITEMS.register("cooked_bear_shank",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_BEAR_SHANK)));
+            () -> food(ModFoods.COOKED_BEAR_SHANK));
     public static final RegistryObject<Item> RAW_CROCODILE_TAIL = ITEMS.register("raw_crocodile_tail",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_CROCODILE_TAIL)));
+            () -> food(ModFoods.RAW_CROCODILE_TAIL));
     public static final RegistryObject<Item> COOKED_CROCODILE_TAIL = ITEMS.register("cooked_crocodile_tail",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_CROCODILE_TAIL)));
+            () -> food(ModFoods.COOKED_CROCODILE_TAIL));
     public static final RegistryObject<Item> RAW_CAIMAN_RIBS = ITEMS.register("raw_caiman_ribs",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_CAIMAN_RIBS)));
+            () -> food(ModFoods.RAW_CAIMAN_RIBS));
     public static final RegistryObject<Item> COOKED_CAIMAN_RIBS = ITEMS.register("cooked_caiman_ribs",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_CAIMAN_RIBS)));
+            () -> food(ModFoods.COOKED_CAIMAN_RIBS));
 
     public static final RegistryObject<Item> RAW_BISON = ITEMS.register("raw_bison",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_BISON)));
+            () -> food(ModFoods.RAW_BISON));
     public static final RegistryObject<Item> COOKED_BISON = ITEMS.register("cooked_bison",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_BISON)));
+            () -> food(ModFoods.COOKED_BISON));
     public static final RegistryObject<Item> RAW_BUNFUNGUS = ITEMS.register("raw_bunfungus",
-            () -> new Item(new Item.Properties().food(ModFoods.RAW_BUNFUNGUS)));
+            () -> food(ModFoods.RAW_BUNFUNGUS));
     public static final RegistryObject<Item> COOKED_BUNFUNGUS = ITEMS.register("cooked_bunfungus",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_BUNFUNGUS)));
+            () -> food(ModFoods.COOKED_BUNFUNGUS));
     public static final RegistryObject<Item> COOKED_CENTIPEDE_LEG = ITEMS.register("cooked_centipede_leg",
-            () -> new Item(new Item.Properties().food(ModFoods.COOKED_CENTIPEDE_LEG)));
+            () -> food(ModFoods.COOKED_CENTIPEDE_LEG));
 
     public static final RegistryObject<Item> GONGYLIDIA_BRUSCHETTA = ITEMS.register("gongylidia_bruschetta",
-            () -> new Item(new Item.Properties().food(ModFoods.GONGYLIDIA_BRUSCHETTA)));
+            () -> food(ModFoods.GONGYLIDIA_BRUSCHETTA));
     public static final RegistryObject<Item> MAGGOT_SALAD = ITEMS.register("maggot_salad",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.MAGGOT_SALAD)));
+            () -> bowlMeal(ModFoods.MAGGOT_SALAD));
     public static final RegistryObject<Item> KANGAROO_STEW = ITEMS.register("kangaroo_stew",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.KANGAROO_STEW)));
+            () -> bowlMeal(ModFoods.KANGAROO_STEW));
     public static final RegistryObject<Item> ACACIA_BLOSSOM_SOUP = ITEMS.register("acacia_blossom_soup",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.ACACIA_BLOSSOM_SOUP)));
+            () -> bowlMeal(ModFoods.ACACIA_BLOSSOM_SOUP));
     public static final RegistryObject<Item> LOBSTER_PASTA = ITEMS.register("lobster_pasta",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.LOBSTER_PASTA)));
+            () -> bowlMeal(ModFoods.LOBSTER_PASTA));
     public static final RegistryObject<Item> BISON_BURGER = ITEMS.register("bison_burger",
-            () -> new Item(new Item.Properties().food(ModFoods.BISON_BURGER)));
+            () -> food(ModFoods.BISON_BURGER));
     public static final RegistryObject<Item> BUNFUNGUS_SANDWICH = ITEMS.register("bunfungus_sandwich",
-            () -> new Item(new Item.Properties().food(ModFoods.BUNFUNGUS_SANDWICH)));
+            () -> food(ModFoods.BUNFUNGUS_SANDWICH));
     public static final RegistryObject<Item> KANGAROO_PASTA = ITEMS.register("kangaroo_pasta",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.KANGAROO_PASTA)));
+            () -> bowlMeal(ModFoods.KANGAROO_PASTA));
     public static final RegistryObject<Item> BEAR_STEW = ITEMS.register("bear_stew",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.BEAR_STEW)));
+            () -> bowlMeal(ModFoods.BEAR_STEW));
     public static final RegistryObject<Item> SWAMP_GUMBO = ITEMS.register("swamp_gumbo",
-            () -> new Item(new Item.Properties().stacksTo(16).food(ModFoods.SWAMP_GUMBO)));
+            () -> bowlMeal(ModFoods.SWAMP_GUMBO));
     public static final RegistryObject<Item> CAIMAN_RIBS_PLATTER = ITEMS.register("caiman_ribs_platter",
-            () -> new Item(new Item.Properties().food(ModFoods.CAIMAN_RIBS_PLATTER)));
+            () -> food(ModFoods.CAIMAN_RIBS_PLATTER));
 
     @Mod.EventBusSubscriber(modid = AlexsCuisine.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD)
     public static class CreativeTabHandler {
